@@ -33,8 +33,9 @@ python3 main.py
 Once you start, a 10-second countdown will begin; simply click wherever you want the spam to be sent during that time but keep in mind, you only have 10 seconds.
 
 ## 📸 Screenshots
-<img width="380" height="496" alt="GUI" src="https://github.com/user-attachments/assets/98f8513f-553e-4570-a744-73d6418f603d" />
 <img width="393" height="529" alt="starting" src="https://github.com/user-attachments/assets/410b69e3-26a7-436a-9a6b-c4c8a7b91a50" />
+-
+<img width="380" height="496" alt="GUI" src="https://github.com/user-attachments/assets/98f8513f-553e-4570-a744-73d6418f603d" />
 
 
 ## 📄 License
