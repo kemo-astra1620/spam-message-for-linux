@@ -6,7 +6,7 @@ This bot is completely harmless; it is simply recommended not to leave it runnin
 
 * **Spammer:** Sends spam messages according to your settings
 * **Easy GUI:** It can be easily stopped thanks to its interface.
-* 
+ 
 ## ⚙️ Setup
 Follow the steps below to run the project on your local computer:
 
@@ -22,7 +22,6 @@ Follow the steps below to run the project on your local computer:
    source venv/bin/activate
    pip3 install -r requirements.txt
    ```
-3.
 
 ## ▶️ Use
 
